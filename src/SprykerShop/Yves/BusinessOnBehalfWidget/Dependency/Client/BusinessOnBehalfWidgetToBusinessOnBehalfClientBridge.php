@@ -7,7 +7,6 @@
 
 namespace SprykerShop\Yves\BusinessOnBehalfWidget\Dependency\Client;
 
-use Generated\Shared\Transfer\CompanyUserCollectionTransfer;
 use Generated\Shared\Transfer\CustomerTransfer;
 
 class BusinessOnBehalfWidgetToBusinessOnBehalfClientBridge implements BusinessOnBehalfWidgetToBusinessOnBehalfClientInterface
@@ -23,11 +22,6 @@ class BusinessOnBehalfWidgetToBusinessOnBehalfClientBridge implements BusinessOn
     public function __construct($businessOnBehalfClient)
     {
         $this->businessOnBehalfClient = $businessOnBehalfClient;
-    }
-
-    public function findActiveCompanyUsersByCustomerId(CustomerTransfer $customerTransfer): CompanyUserCollectionTransfer
-    {
-        return $this->businessOnBehalfClient->findActiveCompanyUsersByCustomerId($customerTransfer);
     }
 
     public function isCompanyUserChangeAllowed(CustomerTransfer $customerTransfer): bool

@@ -7,12 +7,9 @@
 
 namespace SprykerShop\Yves\BusinessOnBehalfWidget\Dependency\Client;
 
-use Generated\Shared\Transfer\CompanyUserCollectionTransfer;
 use Generated\Shared\Transfer\CustomerTransfer;
 
 interface BusinessOnBehalfWidgetToBusinessOnBehalfClientInterface
 {
-    public function findActiveCompanyUsersByCustomerId(CustomerTransfer $customerTransfer): CompanyUserCollectionTransfer;
-
     public function isCompanyUserChangeAllowed(CustomerTransfer $customerTransfer): bool;
 }
